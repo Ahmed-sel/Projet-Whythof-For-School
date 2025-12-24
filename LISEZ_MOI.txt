@@ -1,0 +1,20 @@
+INSTRUCTIONS D'INSTALLATION ET DE LANCEMENT
+
+Bienvenue sur le projet ! Pour que le programme fonctionne correctement sur votre ordinateur, il est IMPERATIF de suivre les etapes ci-dessous dans l'ordre.
+
+--- ETAPE 1 : Installation des Polices (OBLIGATOIRE) ---
+Le programme utilise des polices d'ecriture speciales (pour l'effet Matrix et les codes-barres). Si vous ne les installez pas, l'affichage sera casse.
+
+1. Dans le dossier que vous avez telecharge, reperez les fichiers qui finissent par ".ttf" (exemple: BarCode39Lesbar-3yDM.ttf et Miltown_.ttf).
+2. Double-cliquez sur chaque fichier .ttf.
+3. Une fenetre va s'ouvrir. Cliquez sur le bouton "Installer" situe en haut de cette fenetre.
+4. Repetez l'operation pour tous les fichiers .ttf.
+
+--- ETAPE 2 : Lancer le code ---
+Important : Assurez-vous d'avoir bien extrait (dezippe) tous les fichiers du projet dans un dossier normal avant de lancer quoi que ce soit. Ne lancez pas le code depuis l'interieur du fichier ZIP.
+
+1. Ouvrez votre editeur Python (IDLE, Thonny, VS Code, etc.).
+2. Ouvrez le fichier principal (par exemple matrixcode_rain.py).
+3. Lancez le script.
+
+Amusez-vous bien !
